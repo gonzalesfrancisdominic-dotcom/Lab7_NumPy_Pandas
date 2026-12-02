@@ -1,0 +1,26 @@
+Statistical Robustness and Sensitivity Analysis Report
+=======================================================
+
+Student ID: TUPM-26-4017
+Selected Features: [388, 154, 375, 109, 305]
+Bootstrap Repetitions: 270
+
+Feature Rankings (by Absolute Mean Difference):
+- Feature 388:
+  Available-case Rank: 1 (Mean Diff: -1.4093)
+  Imputed-case Rank:   1 (Mean Diff: -1.2779)
+- Feature 305:
+  Available-case Rank: 3 (Mean Diff: -0.0051)
+  Imputed-case Rank:   2 (Mean Diff: -0.0052)
+- Feature 154:
+  Available-case Rank: 2 (Mean Diff: -0.0337)
+  Imputed-case Rank:   3 (Mean Diff: 0.0044)
+- Feature 109:
+  Available-case Rank: 4 (Mean Diff: 0.0003)
+  Imputed-case Rank:   4 (Mean Diff: -0.0000)
+- Feature 375:
+  Available-case Rank: 5 (Mean Diff: 0.0000)
+  Imputed-case Rank:   5 (Mean Diff: 0.0000)
+
+Interpretation:
+The analysis indicates sensitivity to the preparation method. Features [154, 109] changed the direction of their mean difference. Features [305, 154] changed their relative ranking. Decisions should be interpreted with caution as the results are not fully robust.
